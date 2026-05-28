@@ -1,0 +1,29 @@
+# ----------- ESP-IDF -----------
+# Ignora toda a pasta de compilação (binários, objetos, mapa de memória)
+build/
+
+# Ignora arquivos de configuração gerados automaticamente pelo SDK Configuration Editor
+sdkconfig
+sdkconfig.old
+
+# ----------- VS Code -----------
+# Ignora configurações locais do VS Code (mas mantém a estrutura se necessário)
+.vscode/
+# Se você quiser salvar as tarefas do VS Code mas ignorar o resto, pode usar:
+# .vscode/*
+# !.vscode/extensions.json
+# !.vscode/tasks.json
+
+# ----------- Arquivos Temporários e de Sistema -----------
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+
+# ----------- Python (Usado internamente pelos scripts do IDF) -----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
